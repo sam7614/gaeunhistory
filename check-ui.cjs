@@ -24,7 +24,7 @@ const server=http.createServer((req,res)=>{let file=path.join(root,decodeURIComp
  await page.getByRole('tab',{name:/고려/}).click();
  assert.equal(await page.getByRole('tab',{name:/고려/}).getAttribute('aria-selected'),'true');
  assert((await page.locator('.scope').innerText()).includes('52~67'));
- await page.getByRole('button',{name:'1단계 개념 이해 설명과 사진 속 단서 찾기',exact:true}).click();
+ await page.getByRole('button',{name:'1단계 개념 이해 설명과 사진 속 단서 찾기 · 30문제',exact:true}).click();
  await page.screenshot({path:path.join(__dirname,'../chapter-tabs-desktop.png'),fullPage:true});
  await page.getByRole('button',{name:'새 시험 시작하기',exact:true}).click();
  await page.getByRole('heading',{name:'고려 탐험 시험',exact:true}).waitFor();
