@@ -220,7 +220,7 @@ function createMixedExam(level,previous=[],rng=Math.random){
   const photos=t>=2?freshPick(photoBank(level).filter(q=>q.topic===t),t===2?1:3,previous,rng):[];
   result.push(...short,...choices,...photos);
  }
- return shuffle(result,rng).map(q=>({...q,options:q.type==='short'?[]:shuffle([q.a,...q.wrong],rng)}));
+ return shuffle(result,rng).map(q=>({...q,options:q.type==='short'?[]:shuffle([q.a,...q.wrong],rng),chapter:'three'}));
 }
 function gradeExam(questions,answers,topics=TOPICS){let items=questions.map(q=>({...q,chosen:isAnswered(q,answers)?answers[q.id]:null,correct:isCorrect(q,answers[q.id])}));return {items,correct:items.filter(q=>q.correct).length,score:questions.length?Math.round(items.filter(q=>q.correct).length/questions.length*100):0,topics:topics.map((name,t)=>({name,correct:items.filter(q=>q.topic===t&&q.correct).length,total:items.filter(q=>q.topic===t).length}))};}
 if(typeof module!=='undefined')module.exports={toCloze,shuffle,freshPick,TOPICS,FACTS,makeBank,createExam,createMixedExam,gradeExam,normalizeAnswer,isCorrect,isAnswered,photoBank,shortBank};

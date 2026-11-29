@@ -8,6 +8,7 @@ for(let level=1;level<=5;level++){
  for(let round=0;round<20;round++){
   const exam=b.createMixedExam(level,previous);
   assert.equal(exam.length,30);
+  assert(exam.every(q=>q.chapter===chapter));
   assert.equal(new Set(exam.map(q=>q.id)).size,30);
   assert.equal(exam.filter(q=>q.photo).length,4);
   assert.equal(exam.filter(q=>!q.photo&&q.type==='short').length,12);
