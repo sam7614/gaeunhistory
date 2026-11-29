@@ -2,7 +2,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const core=require('./dist/bank.js');
 const b=require('./dist/joseon.js');
-assert.deepEqual(b.records.reduce((a,q)=>(a[q.topic]++,a),[0,0,0,0]),[24,22,18,20]);
+assert.deepEqual(b.records.reduce((a,q)=>(a[q.topic]++,a),[0,0,0,0]),[24,19,18,19]);
 for(const stage of [1,2,3]){
  const level=stage+1,p=b.plan(level),seen=new Set();let previous=[];
  for(let round=0;round<60;round++){
@@ -33,7 +33,14 @@ for(const q of b.photoBank(2)){
 }
 for(const value of [0,1,5,1.5])assert.throws(()=>b.createMixedExam(value));
 // Every ordinary record can be a cloze; all available source pages are represented.
-assert.equal(b.shortBank(2).length,84);
+assert.equal(b.shortBank(2).length,80);
 const pages=new Set([...b.records,...b.applications,...b.photoBank(2)].flatMap(q=>q.page.split(/[,~]/)));
-for(const page of ['74','75','76','77','78','79','80','81','82','83','84','85','87','88','89','90'])assert(pages.has(page));
+for(const page of ['74','75','76','77','78','79','80','81','82','84','85','87','88','89','90'])assert(pages.has(page));
 console.log('Photo full names, whitespace tolerance, page coverage and input validation passed.');
+
+// Exclude modern museum visits, caption-only trivia and vocabulary not stated in the supplied lesson.
+for(const level of [2,3,4])for(const q of [...b.makeBank(level),...b.shortBank(level),...b.photoBank(level)]){
+ const text=[q.q,q.a,q.cloze,q.why,...(q.wrong??[])].join(' ');
+ assert(!/박물관|안동|명륜당|사군자/.test(text),q.id);
+}
+console.log('Excluded museum-location questions and incidental caption trivia in every question type.');

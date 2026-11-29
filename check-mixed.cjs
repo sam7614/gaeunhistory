@@ -61,3 +61,8 @@ for(const level of [2,3,4]){
  }
 }
 console.log('Exact photo names: all three stages, full names, spacing tolerance and rejection of partial names passed.');
+for(const bank of [core,goryeo])for(const level of [2,3,4])for(const q of [...bank.makeBank(level),...bank.shortBank(level),...bank.photoBank(level)]){
+ const text=[q.q,q.a,q.cloze,q.why,...(q.wrong??[])].join(' ');
+ assert(!/박물관|소장처|관람료|개관 시간/.test(text),q.id);
+}
+console.log('Three Kingdoms and Goryeo question banks exclude museum-visit and collection-location trivia.');
