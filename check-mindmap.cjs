@@ -1,6 +1,13 @@
 const assert=require('node:assert/strict');
 const study=require('./dist/mindmap.js');
 const fs=require('node:fs'),path=require('node:path');
+const audit=require('./docs/mindmap-photo-audit.json');
+assert.equal(audit.reviewedPages.length,53);
+assert.equal(new Set(audit.reviewedPages.map(p=>p.source)).size,53);
+assert.equal(audit.photos.length,81);
+assert.deepEqual(audit.counts,{three:43,goryeo:18,joseon:20});
+assert.deepEqual(audit.missingSourcePages.joseon,[86]);
+assert.equal(audit.photos.filter(p=>!p.previouslyLinked).length,45);
 assert.deepEqual(study.choices,['three','goryeo','joseon']);
 for(const key of study.choices){
  const tree=new study.Tree(key),all=[...tree.byId.values()];
@@ -46,13 +53,20 @@ for(const key of study.choices){
  assert(nodes.filter(n=>!n.children.length).every(n=>n.depth===3&&n.page&&n.label.length<145),'Each explanation has a textbook page and stays concise.');
  assert(nodes.filter(n=>n.depth===2).every(n=>n.children.length>0),'Every concept explains its meaning.');
  const pictures=nodes.filter(n=>n.image);
- assert.equal(pictures.length,{three:11,goryeo:10,joseon:15}[key]);
+ assert.equal(pictures.length,{three:43,goryeo:18,joseon:20}[key]);
  assert.equal(new Set(pictures.map(n=>n.image)).size,pictures.length);
  for(const picture of pictures){
   assert(picture.alt.includes(picture.label)&&picture.page);
   assert(picture.image.startsWith(key==='three'?'photos/':`photos/${key}/`));
   if(key==='three')assert(!/photos\/(goryeo|joseon)\//.test(picture.image));
   assert(fs.existsSync(path.join(__dirname,'dist',picture.image)));
+  const entry=audit.photos.find(p=>p.image===picture.image&&p.chapter===key);
+  assert(entry,`Missing textbook audit record: ${picture.image}`);
+  assert.equal(picture.label,entry.label);
+  assert.equal(picture.page,entry.page);
+  assert.equal(tree.byId.get(tree.parents.get(picture.id)).label,entry.concept);
+  const reviewed=audit.reviewedPages.find(p=>p.source===entry.source);
+  assert(reviewed&&reviewed.chapter===key&&reviewed.linkedImages.includes(picture.image));
  }
  if(key==='goryeo'){
   const teapot=pictures.find(n=>n.image.endsWith('/g-teapot.jpg'));
@@ -63,5 +77,7 @@ for(const key of study.choices){
  assert(!/정답|벌칙이 적혀 있어요.*적어요|사진에 나온.*전체 이름을 적어요/.test(text),'Study notes must not contain quiz-answer instructions.');
  if(key==='joseon')assert(nodes.every(n=>n.page!=='86'));
 }
+for(const photo of audit.photos)assert([...new study.Tree(photo.chapter).byId.values()].some(n=>n.image===photo.image),'Every catalogued photo is reachable from a study branch.');
+assert([...new study.Tree('goryeo').byId.values()].some(n=>n.label.includes('고인돌')&&n.label.includes('이전 시대')),'The prehistoric review photo must not be presented as a Goryeo artifact.');
 assert.throws(()=>new study.Tree('unknown'));
 console.log('All three folder-level study maps passed.');

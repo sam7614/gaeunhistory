@@ -67,7 +67,8 @@ const STUDY_MAP=(()=>{
     concept('금속 활자를 만드는 과정','63','밀랍에 글자를 새기고 밀랍 가지에 붙인 뒤 거푸집으로 감싸요.','거푸집을 가열해 밀랍을 녹여 내고 쇳물을 부어요. 식은 뒤 거푸집을 떼어 활자를 완성해요.'),
     concept('고려청자의 특징과 쓰임새','64','고려청자는 푸른 빛깔의 도자기로 고려를 대표하는 공예품이에요.','지배층은 물병·찻잔·접시·주전자·베개·기와·의자 등을 청자로 만들어 사용했어요.','처음에는 맑고 투명한 푸른빛의 순청자를 만들었고, 이후 상감 기법을 활용한 청자가 발달했어요.'),
     concept('상감 기법과 투각','64','상감 기법은 도자기 표면을 파서 무늬를 새긴 뒤 다른 색의 흙을 채워 굽는 기법이에요.','투각은 표현할 대상에 구멍이 나도록 만드는 기법이에요.'),
-    concept('교과서에 나온 고려청자','64','청자 어룡형 주전자 · 청자 상감 모란 구름 학 무늬 베개 · 청자 상감 운학문 매병','청자 투각 의자 · 청자 투각 칠보무늬 뚜껑 향로','청자의 이름에는 무늬나 모양, 주전자·매병·베개 같은 쓰임새가 담겨 있어요.')
+    concept('교과서에 나온 고려청자','64','청자 어룡형 주전자 · 청자 상감 모란 구름 학 무늬 베개 · 청자 상감 운학문 매병','청자 투각 의자 · 청자 투각 칠보무늬 뚜껑 향로','청자의 이름에는 무늬나 모양, 주전자·매병·베개 같은 쓰임새가 담겨 있어요.'),
+    concept('단원 마무리: 이전 시대의 무덤','67','고인돌은 청동기 시대의 무덤이에요. 67쪽 단원 마무리에서 앞선 시대의 유산을 복습해요.')
    ])
   ])},
   joseon:{name:'조선',chapter:'joseon',scope:'72~85, 87~91',root:topic('유교 문화가 발달한 조선',[
@@ -120,9 +121,15 @@ const STUDY_MAP=(()=>{
     const image=`photos/${chapter==='three'?'':chapter+'/'}${key}.jpg`;
     const source=photoSources[chapter].find(p=>p.image===image);if(!source)throw Error(`교과서 사진이 없어요: ${image}`);
     const name=photoNames[key]??source.a;
-    node.children.push({label:name,page:source.page,image,alt:`교과서 사진: ${name}`,chapter});
+    node.children.push({label:name,page:key==='g-blocks'?'63':source.page,image,alt:`교과서 사진: ${name}`,chapter});
    }
   }
+ }
+ const additions=typeof module!=='undefined'?require('./mindmap-photo-additions.js'):MINDMAP_PHOTO_ADDITIONS;
+ for(const photo of additions){
+  const node=maps[photo.chapter].root.children.flatMap(t=>t.children).find(n=>n.label===photo.concept);
+  if(!node)throw Error(`교과서 사진의 학습 가지를 찾을 수 없어요: ${photo.concept}`);
+  node.children.push({...photo,alt:`교과서 사진: ${photo.label}`});
  }
  const choices=['three','goryeo','joseon'];
  const nodeWidth=depth=>depth===0?220:depth===1?220:depth===2?240:310;

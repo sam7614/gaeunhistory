@@ -42,12 +42,18 @@ const server=http.createServer((req,res)=>{let file=path.join(root,decodeURIComp
   }
   assert.equal(await page.locator('[data-map-node]').count(),await page.evaluate(()=>MindmapUI.tree.byId.size));
   const pictures=page.locator('.map-photo-thumb');
-  assert.equal(await pictures.count(),{three:11,goryeo:10,joseon:15}[key]);
+  assert.equal(await pictures.count(),{three:43,goryeo:18,joseon:20}[key]);
   for(let i=0;i<await pictures.count();i++){
    const picture=pictures.nth(i);await picture.scrollIntoViewIfNeeded();
    await picture.evaluate(img=>img.decode());
    assert(await picture.evaluate(img=>img.complete&&img.naturalWidth>0));
   }
+  const addedKey={three:'map-balhae-lantern',goryeo:'map-panjeon',joseon:'map-samjeondo'}[key];
+  await page.locator(`.map-photo-thumb[src$="/${addedKey}.jpg"]`).click();
+  assert((await page.locator('#map-photo-full').getAttribute('src')).endsWith(`/${addedKey}.jpg`));
+  await page.locator('#map-photo-full').evaluate(img=>img.decode());
+  await page.screenshot({path:path.join(__dirname,`../mindmap-added-${key}.png`),fullPage:true});
+  await page.keyboard.press('Escape');
   const firstPhoto=pictures.first();await firstPhoto.click();
   const dialog=page.locator('#map-photo-dialog');await dialog.waitFor({state:'visible'});
   assert.equal(await page.locator('#map-photo-full').getAttribute('src'),await firstPhoto.getAttribute('src'));
@@ -104,5 +110,5 @@ const server=http.createServer((req,res)=>{let file=path.join(root,decodeURIComp
  await page.getByRole('button',{name:'스피드 퀴즈 선택',exact:true}).click();
  assert.equal(await page.getByRole('heading',{name:'스피드 퀴즈',exact:true}).count(),1);
  assert.deepEqual(errors,[]);
- console.log('Mindmap UI passed: all eras, progressive expansion, 36 textbook photos loaded, matched enlarged images, keyboard/Escape/focus restore, mobile viewer, layout and quiz isolation.');
+ console.log('Mindmap UI passed: all eras, progressive expansion, 81 textbook photos loaded, matched enlarged images, keyboard/Escape/focus restore, mobile viewer, layout and quiz isolation.');
  }finally{await browser?.close();server.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

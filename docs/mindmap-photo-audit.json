@@ -1,0 +1,1538 @@
+{
+  "scope": "제공된 교과서 사진 53장에 실제로 보이는 유물·유적·기록물·고분 벽화와 학습 그림. 같은 유물의 반복 사진은 대표 자료로 연결하고, 중요한 앞·뒷면은 각각 연결.",
+  "missingSourcePages": {
+    "joseon": [
+      86
+    ]
+  },
+  "counts": {
+    "three": 43,
+    "goryeo": 18,
+    "joseon": 20
+  },
+  "reviewedPages": [
+    {
+      "chapter": "three",
+      "page": 32,
+      "source": "신라/KakaoTalk_20261009_131304504_17.jpg",
+      "linkedImages": [],
+      "note": "건국 이야기 그림과 지도이며 유물 사진은 없음."
+    },
+    {
+      "chapter": "three",
+      "page": 33,
+      "source": "신라/KakaoTalk_20261009_131304504_16.jpg",
+      "linkedImages": [
+        "photos/three/map-seven-sword.jpg",
+        "photos/three/map-gwanggaeto.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "three",
+      "page": 34,
+      "source": "신라/KakaoTalk_20261009_131304504_15.jpg",
+      "linkedImages": [
+        "photos/three/map-jinheung.jpg",
+        "photos/three/map-iron.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "three",
+      "page": 35,
+      "source": "신라/KakaoTalk_20261009_131304504_14.jpg",
+      "linkedImages": [],
+      "note": "학습 활동과 지도이며 유물 사진은 없음."
+    },
+    {
+      "chapter": "three",
+      "page": 36,
+      "source": "신라/KakaoTalk_20261009_131304504_13.jpg",
+      "linkedImages": [
+        "photos/three/map-wanghoedo.jpg",
+        "photos/three/map-afrasiab.jpg",
+        "photos/three/map-glass.jpg",
+        "photos/three/map-sword.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "three",
+      "page": 37,
+      "source": "신라/KakaoTalk_20261009_131304504_12.jpg",
+      "linkedImages": [
+        "photos/three/map-susanri.jpg",
+        "photos/three/map-takamatsu.jpg",
+        "photos/three/map-pensive.jpg",
+        "photos/three/map-japan-pensive.jpg",
+        "photos/three/map-gaya-crown.jpg",
+        "photos/three/map-japan-crown.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "three",
+      "page": 38,
+      "source": "신라/KakaoTalk_20261009_131304504_11.jpg",
+      "linkedImages": [
+        "photos/three/map-sogdian.jpg",
+        "photos/three/map-warrior.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "three",
+      "page": 39,
+      "source": "신라/KakaoTalk_20261009_131304504_10.jpg",
+      "linkedImages": [],
+      "note": "인물 설명용 삽화이며 실제 유물 사진은 없음."
+    },
+    {
+      "chapter": "three",
+      "page": 40,
+      "source": "신라/KakaoTalk_20261009_131304504_09.jpg",
+      "linkedImages": [],
+      "note": "골품제 설명용 삽화이며 유물 사진은 없음."
+    },
+    {
+      "chapter": "three",
+      "page": 41,
+      "source": "신라/KakaoTalk_20261009_131304504_08.jpg",
+      "linkedImages": [
+        "photos/three/map-anak.jpg",
+        "photos/three/map-outing.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "three",
+      "page": 42,
+      "source": "신라/KakaoTalk_20261009_131304504_07.jpg",
+      "linkedImages": [],
+      "note": "진대법과 설씨녀 이야기의 현대 학습 삽화."
+    },
+    {
+      "chapter": "three",
+      "page": 43,
+      "source": "신라/KakaoTalk_20261009_131304504_06.jpg",
+      "linkedImages": [
+        "photos/dice.jpg",
+        "photos/wrestling.jpg",
+        "photos/hunting.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "three",
+      "page": 44,
+      "source": "신라/KakaoTalk_20261009_131304504_05.jpg",
+      "linkedImages": [
+        "photos/yeonga.jpg",
+        "photos/three/map-yeonga-back.jpg",
+        "photos/three/map-dancing.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "three",
+      "page": 45,
+      "source": "신라/KakaoTalk_20261009_131304504_04.jpg",
+      "linkedImages": [
+        "photos/mireuk.jpg",
+        "photos/incense.jpg",
+        "photos/tomb.jpg",
+        "photos/three/map-king-ornament.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "three",
+      "page": 46,
+      "source": "신라/KakaoTalk_20261009_131304504_03.jpg",
+      "linkedImages": [
+        "photos/cheomseongdae.jpg",
+        "photos/crown.jpg",
+        "photos/three/map-bunhwang.jpg",
+        "photos/three/map-rider-cup.jpg",
+        "photos/three/map-armor.jpg",
+        "photos/three/map-gaya-tombs.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "three",
+      "page": 47,
+      "source": "신라/KakaoTalk_20261009_131304504_02.jpg",
+      "linkedImages": [
+        "photos/buddha.jpg",
+        "photos/dabotap.jpg",
+        "photos/three/map-bulguksa.jpg",
+        "photos/three/map-three-story.jpg",
+        "photos/three/map-dharani.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "three",
+      "page": 48,
+      "source": "신라/KakaoTalk_20261009_131304504_01.jpg",
+      "linkedImages": [
+        "photos/three/map-balhae-lantern.jpg",
+        "photos/three/map-goguryeo-tile.jpg",
+        "photos/three/map-balhae-tile.jpg",
+        "photos/three/map-imsin.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "three",
+      "page": 49,
+      "source": "신라/KakaoTalk_20261009_131304504.jpg",
+      "linkedImages": [],
+      "note": "유물의 현대 그림은 본문 43~48쪽의 실제 사진으로 확인하도록 중복 제외."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 52,
+      "source": "고려/KakaoTalk_20261104_222001800_15.jpg",
+      "linkedImages": [
+        "photos/goryeo/map-wanggeon.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 53,
+      "source": "고려/KakaoTalk_20261104_222001800_14.jpg",
+      "linkedImages": [],
+      "note": "교육·최승로·성종을 설명하는 현대 학습 삽화."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 54,
+      "source": "고려/KakaoTalk_20261104_222001800_12.jpg",
+      "linkedImages": [],
+      "note": "강감찬 동상은 오늘날의 기념 조형물로, 고려 시대 유물 사진과 구분해 제외."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 55,
+      "source": "고려/KakaoTalk_20261104_222001800_10.jpg",
+      "linkedImages": [],
+      "note": "무신 정변·역사 인물 카드 활동의 현대 삽화."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 56,
+      "source": "고려/KakaoTalk_20261104_222001800_13.jpg",
+      "linkedImages": [
+        "photos/goryeo/map-mirror.jpg",
+        "photos/goryeo/map-lacquer.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 57,
+      "source": "고려/KakaoTalk_20261104_222001800_11.jpg",
+      "linkedImages": [
+        "photos/goryeo/g-jokduri.jpg"
+      ],
+      "note": "족두리를 포함. 솜옷·솜이불과 상추쌈은 생활 변화 설명용 현대 사진."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 58,
+      "source": "고려/KakaoTalk_20261104_222001800_09.jpg",
+      "linkedImages": [
+        "photos/goryeo/map-tomb-mural.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 59,
+      "source": "고려/KakaoTalk_20261104_222001800_08.jpg",
+      "linkedImages": [
+        "photos/goryeo/map-inheritance.jpg",
+        "photos/goryeo/g-rite.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 60,
+      "source": "고려/KakaoTalk_20261104_222001800_07.jpg",
+      "linkedImages": [],
+      "note": "불교 생활의 현대 학습 삽화. 왼쪽 불상도 그림으로 표현된 배경."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 61,
+      "source": "고려/KakaoTalk_20261104_222001800_06.jpg",
+      "linkedImages": [
+        "photos/goryeo/g-festival.jpg"
+      ],
+      "note": "연등회 장면은 교과서 학습 그림으로 표시."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 62,
+      "source": "고려/KakaoTalk_20261104_222001800_05.jpg",
+      "linkedImages": [
+        "photos/goryeo/map-panjeon.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 63,
+      "source": "고려/KakaoTalk_20261104_222001800_04.jpg",
+      "linkedImages": [
+        "photos/goryeo/g-blocks.jpg",
+        "photos/goryeo/g-jikji.jpg",
+        "photos/goryeo/g-type.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 64,
+      "source": "고려/KakaoTalk_20261104_222001800_03.jpg",
+      "linkedImages": [
+        "photos/goryeo/g-pillow.jpg",
+        "photos/goryeo/g-stool.jpg",
+        "photos/goryeo/g-vase.jpg",
+        "photos/goryeo/g-incense.jpg",
+        "photos/goryeo/g-teapot.jpg"
+      ],
+      "note": "본문의 유물·유적·고분 벽화 사진을 목록과 대조해 연결."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 65,
+      "source": "고려/KakaoTalk_20261104_222001800_02.jpg",
+      "linkedImages": [],
+      "note": "주제 마무리 문제·활동 그림. 유물 사진 없음."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 66,
+      "source": "고려/KakaoTalk_20261104_222001800_01.jpg",
+      "linkedImages": [],
+      "note": "단원 마무리의 유물 그림은 삼국시대 본문 사진과 중복."
+    },
+    {
+      "chapter": "goryeo",
+      "page": 67,
+      "source": "고려/KakaoTalk_20261104_222001800.jpg",
+      "linkedImages": [
+        "photos/goryeo/map-dolmen.jpg"
+      ],
+      "note": "고인돌은 청동기 시대 복습 자료로 별도 표시. 고려청자·미륵사지 석탑·광개토 대왕릉비·금관·발해 석등은 본문의 사진과 중복."
+    },
+    {
+      "chapter": "joseon",
+      "page": 72,
+      "source": "조선_읽기/IMG_6754.jpg",
+      "linkedImages": [],
+      "note": "종묘 사진을 대표 자료로 연결."
+    },
+    {
+      "chapter": "joseon",
+      "page": 73,
+      "source": "조선_읽기/IMG_6755.jpg",
+      "linkedImages": [
+        "photos/joseon/j-hunmin.jpg"
+      ],
+      "note": "훈민정음 언해본 사진을 대표 자료로 연결."
+    },
+    {
+      "chapter": "joseon",
+      "page": 74,
+      "source": "조선_읽기/IMG_6756.jpg",
+      "linkedImages": [],
+      "note": "조선 건국의 현대 학습 삽화."
+    },
+    {
+      "chapter": "joseon",
+      "page": 75,
+      "source": "조선_읽기/IMG_6757.jpg",
+      "linkedImages": [
+        "photos/joseon/j-gyeongbok.jpg",
+        "photos/joseon/j-jongmyo.jpg",
+        "photos/joseon/j-sajik.jpg",
+        "photos/joseon/j-sungnye.jpg"
+      ],
+      "note": "경복궁·종묘·사직단·숭례문 사진을 연결. 흥인지문·돈의문·숙정문은 지도 속 그림으로 실제 사진이 아님."
+    },
+    {
+      "chapter": "joseon",
+      "page": 76,
+      "source": "조선_읽기/IMG_6758.jpg",
+      "linkedImages": [],
+      "note": "대외 관계를 설명한 지도와 현대 학습 삽화."
+    },
+    {
+      "chapter": "joseon",
+      "page": 77,
+      "source": "조선_읽기/IMG_6759.jpg",
+      "linkedImages": [],
+      "note": "전쟁 삽화와 징비록 인용문이며 책 자체의 사진은 없음."
+    },
+    {
+      "chapter": "joseon",
+      "page": 78,
+      "source": "조선_읽기/IMG_6760.jpg",
+      "linkedImages": [
+        "photos/joseon/map-samjeondo.jpg"
+      ],
+      "note": "삼전도비 사진을 연결. 전투 장면과 신하의 모습은 현대 삽화."
+    },
+    {
+      "chapter": "joseon",
+      "page": 79,
+      "source": "조선_읽기/IMG_6761.jpg",
+      "linkedImages": [],
+      "note": "쇄미록·병자일기 내용의 현대 학습 삽화이며 일기 원본의 사진은 없음."
+    },
+    {
+      "chapter": "joseon",
+      "page": 80,
+      "source": "조선_읽기/IMG_6762.jpg",
+      "linkedImages": [
+        "photos/joseon/j-gyeongguk.jpg"
+      ],
+      "note": "경국대전 사진을 연결. 법 조항은 현대 설명 그림."
+    },
+    {
+      "chapter": "joseon",
+      "page": 81,
+      "source": "조선_읽기/IMG_6763.jpg",
+      "linkedImages": [
+        "photos/joseon/j-seodang.jpg",
+        "photos/joseon/map-hyanggyo.jpg",
+        "photos/joseon/map-sungkyunkwan.jpg"
+      ],
+      "note": "김홍도의 서당과 강릉향교·성균관 명륜당 사진을 연결."
+    },
+    {
+      "chapter": "joseon",
+      "page": 82,
+      "source": "조선_읽기/IMG_6764.jpg",
+      "linkedImages": [
+        "photos/joseon/j-samgang.jpg"
+      ],
+      "note": "삼강행실도 판면과 부분 확대가 같은 자료이므로 대표 판면 연결."
+    },
+    {
+      "chapter": "joseon",
+      "page": 83,
+      "source": "조선_읽기/IMG_6765.jpg",
+      "linkedImages": [],
+      "note": "현대 박물관 전시·디지털 체험 화면. 교과서 유물 자체의 사진과 구분해 제외."
+    },
+    {
+      "chapter": "joseon",
+      "page": 84,
+      "source": "조선_읽기/IMG_6766.jpg",
+      "linkedImages": [],
+      "note": "신분별 생활의 현대 학습 삽화."
+    },
+    {
+      "chapter": "joseon",
+      "page": 85,
+      "source": "조선_읽기/IMG_6767.jpg",
+      "linkedImages": [],
+      "note": "신분별 생활의 현대 학습 삽화."
+    },
+    {
+      "chapter": "joseon",
+      "page": 87,
+      "source": "조선_읽기/IMG_6768.jpg",
+      "linkedImages": [
+        "photos/joseon/map-board.jpg",
+        "photos/joseon/map-yunmok.jpg"
+      ],
+      "note": "승경도판·윤목 사진을 연결. 놀이 과정은 현대 학습 삽화."
+    },
+    {
+      "chapter": "joseon",
+      "page": 88,
+      "source": "조선_읽기/IMG_6769.jpg",
+      "linkedImages": [],
+      "note": "세종 설명 그림과 훈민정음 언해본 발췌. 책 사진은 73쪽 대표 자료와 중복."
+    },
+    {
+      "chapter": "joseon",
+      "page": 89,
+      "source": "조선_읽기/IMG_6770.jpg",
+      "linkedImages": [
+        "photos/joseon/j-nongsa.jpg",
+        "photos/joseon/j-medical.jpg",
+        "photos/joseon/j-buncheong.jpg",
+        "photos/joseon/j-white.jpg"
+      ],
+      "note": "책·도자기 사진을 모두 연결. 사용 모습을 나타낸 현대 삽화 제외."
+    },
+    {
+      "chapter": "joseon",
+      "page": 90,
+      "source": "조선_읽기/IMG_6771.jpg",
+      "linkedImages": [
+        "photos/joseon/j-honcheon.jpg",
+        "photos/joseon/j-sundial.jpg",
+        "photos/joseon/j-rain.jpg"
+      ],
+      "note": "혼천의·앙부일구·측우기 사진을 연결. 자격루는 본문 설명만 있고 사진은 없음."
+    },
+    {
+      "chapter": "joseon",
+      "page": 91,
+      "source": "조선_읽기/IMG_6772.jpg",
+      "linkedImages": [],
+      "note": "주제 마무리의 유물은 현대 그림이며 본문 사진과 중복."
+    }
+  ],
+  "photos": [
+    {
+      "chapter": "three",
+      "label": "주령구",
+      "page": "43",
+      "image": "photos/dice.jpg",
+      "concept": "고대 국가의 놀이",
+      "source": "신라/KakaoTalk_20261009_131304504_06.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "three",
+      "label": "각저총의 씨름도",
+      "page": "43",
+      "image": "photos/wrestling.jpg",
+      "concept": "고대 국가의 놀이",
+      "source": "신라/KakaoTalk_20261009_131304504_06.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "three",
+      "label": "무용총의 수렵도",
+      "page": "43",
+      "image": "photos/hunting.jpg",
+      "concept": "고대 국가의 놀이",
+      "source": "신라/KakaoTalk_20261009_131304504_06.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "three",
+      "label": "금동 연가 7년명 여래 입상",
+      "page": "44",
+      "image": "photos/yeonga.jpg",
+      "concept": "고구려의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_05.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "three",
+      "label": "익산 미륵사지 석탑",
+      "page": "45",
+      "image": "photos/mireuk.jpg",
+      "concept": "백제의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_04.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "three",
+      "label": "백제 금동 대향로",
+      "page": "45",
+      "image": "photos/incense.jpg",
+      "concept": "백제의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_04.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "three",
+      "label": "무령왕릉",
+      "page": "45",
+      "image": "photos/tomb.jpg",
+      "concept": "백제의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_04.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "three",
+      "label": "경주 첨성대",
+      "page": "46",
+      "image": "photos/cheomseongdae.jpg",
+      "concept": "신라와 가야의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_03.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "three",
+      "label": "금관총 금관",
+      "page": "46",
+      "image": "photos/crown.jpg",
+      "concept": "신라와 가야의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_03.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "three",
+      "label": "경주 석굴암 석굴",
+      "page": "47",
+      "image": "photos/buddha.jpg",
+      "concept": "통일신라의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_02.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "three",
+      "label": "경주 불국사 다보탑",
+      "page": "47",
+      "image": "photos/dabotap.jpg",
+      "concept": "통일신라의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_02.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "goryeo",
+      "label": "족두리",
+      "page": "57",
+      "image": "photos/goryeo/g-jokduri.jpg",
+      "concept": "원과 주고받은 문화",
+      "source": "고려/KakaoTalk_20261104_222001800_11.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "goryeo",
+      "label": "연등회 모습",
+      "page": "61",
+      "image": "photos/goryeo/g-festival.jpg",
+      "concept": "연등회와 팔관회",
+      "source": "고려/KakaoTalk_20261104_222001800_06.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "goryeo",
+      "label": "팔만대장경",
+      "page": "63",
+      "image": "photos/goryeo/g-blocks.jpg",
+      "concept": "팔만대장경",
+      "source": "고려/KakaoTalk_20261104_222001800_04.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "goryeo",
+      "label": "직지",
+      "page": "63",
+      "image": "photos/goryeo/g-jikji.jpg",
+      "concept": "목판 인쇄와 금속 활자",
+      "source": "고려/KakaoTalk_20261104_222001800_04.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "goryeo",
+      "label": "금속 활자",
+      "page": "63",
+      "image": "photos/goryeo/g-type.jpg",
+      "concept": "목판 인쇄와 금속 활자",
+      "source": "고려/KakaoTalk_20261104_222001800_04.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "goryeo",
+      "label": "청자 상감 모란 구름 학 무늬 베개",
+      "page": "64",
+      "image": "photos/goryeo/g-pillow.jpg",
+      "concept": "교과서에 나온 고려청자",
+      "source": "고려/KakaoTalk_20261104_222001800_03.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "goryeo",
+      "label": "청자 투각 의자",
+      "page": "64",
+      "image": "photos/goryeo/g-stool.jpg",
+      "concept": "교과서에 나온 고려청자",
+      "source": "고려/KakaoTalk_20261104_222001800_03.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "goryeo",
+      "label": "청자 상감 운학문 매병",
+      "page": "64",
+      "image": "photos/goryeo/g-vase.jpg",
+      "concept": "교과서에 나온 고려청자",
+      "source": "고려/KakaoTalk_20261104_222001800_03.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "goryeo",
+      "label": "청자 투각 칠보무늬 뚜껑 향로",
+      "page": "64",
+      "image": "photos/goryeo/g-incense.jpg",
+      "concept": "교과서에 나온 고려청자",
+      "source": "고려/KakaoTalk_20261104_222001800_03.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "goryeo",
+      "label": "청자 어룡형 주전자",
+      "page": "64",
+      "image": "photos/goryeo/g-teapot.jpg",
+      "concept": "교과서에 나온 고려청자",
+      "source": "고려/KakaoTalk_20261104_222001800_03.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "경복궁",
+      "page": "75",
+      "image": "photos/joseon/j-gyeongbok.jpg",
+      "concept": "유교 정신이 반영된 한양",
+      "source": "조선_읽기/IMG_6757.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "종묘",
+      "page": "75",
+      "image": "photos/joseon/j-jongmyo.jpg",
+      "concept": "유교 정신이 반영된 한양",
+      "source": "조선_읽기/IMG_6757.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "사직단",
+      "page": "75",
+      "image": "photos/joseon/j-sajik.jpg",
+      "concept": "유교 정신이 반영된 한양",
+      "source": "조선_읽기/IMG_6757.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "숭례문",
+      "page": "75",
+      "image": "photos/joseon/j-sungnye.jpg",
+      "concept": "유교 정신이 반영된 한양",
+      "source": "조선_읽기/IMG_6757.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "경국대전",
+      "page": "80",
+      "image": "photos/joseon/j-gyeongguk.jpg",
+      "concept": "기본 법전 경국대전",
+      "source": "조선_읽기/IMG_6762.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "김홍도의 「서당」",
+      "page": "81",
+      "image": "photos/joseon/j-seodang.jpg",
+      "concept": "교육과 과거 시험",
+      "source": "조선_읽기/IMG_6763.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "삼강행실도",
+      "page": "82",
+      "image": "photos/joseon/j-samgang.jpg",
+      "concept": "삼강행실도",
+      "source": "조선_읽기/IMG_6764.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "훈민정음 언해본",
+      "page": "73,88",
+      "image": "photos/joseon/j-hunmin.jpg",
+      "concept": "훈민정음 창제",
+      "source": "조선_읽기/IMG_6755.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "농사직설",
+      "page": "89",
+      "image": "photos/joseon/j-nongsa.jpg",
+      "concept": "다양한 책의 편찬",
+      "source": "조선_읽기/IMG_6770.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "향약집성방",
+      "page": "89",
+      "image": "photos/joseon/j-medical.jpg",
+      "concept": "다양한 책의 편찬",
+      "source": "조선_읽기/IMG_6770.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "분청사기 철화 연꽃 물고기무늬 병",
+      "page": "89",
+      "image": "photos/joseon/j-buncheong.jpg",
+      "concept": "양반 중심의 문화와 도자기",
+      "source": "조선_읽기/IMG_6770.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "백자 끈 무늬 병",
+      "page": "89",
+      "image": "photos/joseon/j-white.jpg",
+      "concept": "양반 중심의 문화와 도자기",
+      "source": "조선_읽기/IMG_6770.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "혼천의",
+      "page": "90",
+      "image": "photos/joseon/j-honcheon.jpg",
+      "concept": "농사에 도움을 준 과학",
+      "source": "조선_읽기/IMG_6771.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "앙부일구",
+      "page": "90",
+      "image": "photos/joseon/j-sundial.jpg",
+      "concept": "시각과 비의 양을 잰 기구",
+      "source": "조선_읽기/IMG_6771.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "joseon",
+      "label": "창덕궁 이문원 측우기",
+      "page": "90",
+      "image": "photos/joseon/j-rain.jpg",
+      "concept": "시각과 비의 양을 잰 기구",
+      "source": "조선_읽기/IMG_6771.jpg",
+      "previouslyLinked": true
+    },
+    {
+      "chapter": "three",
+      "key": "seven-sword",
+      "label": "칠지도",
+      "page": "33",
+      "concept": "백제의 건국과 발전",
+      "source": "신라/KakaoTalk_20261009_131304504_16.jpg",
+      "crop": [
+        0.18,
+        0.63,
+        0.3,
+        0.865
+      ],
+      "image": "photos/three/map-seven-sword.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "gwanggaeto",
+      "label": "광개토 대왕릉비",
+      "page": "33",
+      "concept": "고구려의 건국과 발전",
+      "source": "신라/KakaoTalk_20261009_131304504_16.jpg",
+      "crop": [
+        0.56,
+        0.615,
+        0.71,
+        0.865
+      ],
+      "image": "photos/three/map-gwanggaeto.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "jinheung",
+      "label": "서울 북한산 신라 진흥왕 순수비",
+      "page": "34",
+      "concept": "신라의 건국과 발전",
+      "source": "신라/KakaoTalk_20261009_131304504_15.jpg",
+      "crop": [
+        0.035,
+        0.71,
+        0.28,
+        0.91
+      ],
+      "image": "photos/three/map-jinheung.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "iron",
+      "label": "덩이쇠",
+      "page": "34",
+      "concept": "가야의 발전과 변화",
+      "source": "신라/KakaoTalk_20261009_131304504_15.jpg",
+      "crop": [
+        0.6,
+        0.73,
+        0.94,
+        0.82
+      ],
+      "image": "photos/three/map-iron.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "wanghoedo",
+      "label": "중국에 방문한 삼국 사신의 모습 — 왕회도",
+      "page": "36",
+      "concept": "중국·북방 민족·서역과 교류",
+      "source": "신라/KakaoTalk_20261009_131304504_13.jpg",
+      "crop": [
+        0.68,
+        0.435,
+        0.95,
+        0.6
+      ],
+      "image": "photos/three/map-wanghoedo.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "afrasiab",
+      "label": "아프라시아브 궁전 벽화",
+      "page": "36",
+      "concept": "중국·북방 민족·서역과 교류",
+      "source": "신라/KakaoTalk_20261009_131304504_13.jpg",
+      "crop": [
+        0.12,
+        0.73,
+        0.45,
+        0.88
+      ],
+      "image": "photos/three/map-afrasiab.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "glass",
+      "label": "경주 황남 대총에서 발견된 유리 제품",
+      "page": "36",
+      "concept": "중국·북방 민족·서역과 교류",
+      "source": "신라/KakaoTalk_20261009_131304504_13.jpg",
+      "crop": [
+        0.49,
+        0.75,
+        0.67,
+        0.87
+      ],
+      "image": "photos/three/map-glass.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "sword",
+      "label": "경주 계림로 보검",
+      "page": "36",
+      "concept": "중국·북방 민족·서역과 교류",
+      "source": "신라/KakaoTalk_20261009_131304504_13.jpg",
+      "crop": [
+        0.7,
+        0.75,
+        0.94,
+        0.91
+      ],
+      "image": "photos/three/map-sword.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "susanri",
+      "label": "고구려 수산리 고분 벽화",
+      "page": "37",
+      "concept": "일본에 문화를 전함",
+      "source": "신라/KakaoTalk_20261009_131304504_12.jpg",
+      "crop": [
+        0.15,
+        0.26,
+        0.35,
+        0.48
+      ],
+      "image": "photos/three/map-susanri.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "takamatsu",
+      "label": "일본 다카마쓰 고분 벽화",
+      "page": "37",
+      "concept": "일본에 문화를 전함",
+      "source": "신라/KakaoTalk_20261009_131304504_12.jpg",
+      "crop": [
+        0.37,
+        0.26,
+        0.56,
+        0.48
+      ],
+      "image": "photos/three/map-takamatsu.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "pensive",
+      "label": "삼국 시대의 금동 미륵보살 반가 사유상",
+      "page": "37",
+      "concept": "일본에 문화를 전함",
+      "source": "신라/KakaoTalk_20261009_131304504_12.jpg",
+      "crop": [
+        0.61,
+        0.38,
+        0.77,
+        0.64
+      ],
+      "image": "photos/three/map-pensive.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "japan-pensive",
+      "label": "일본의 목조 미륵보살 반가 사유상",
+      "page": "37",
+      "concept": "일본에 문화를 전함",
+      "source": "신라/KakaoTalk_20261009_131304504_12.jpg",
+      "crop": [
+        0.79,
+        0.38,
+        0.94,
+        0.65
+      ],
+      "image": "photos/three/map-japan-pensive.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "gaya-crown",
+      "label": "가야 금동관",
+      "page": "37",
+      "concept": "일본에 문화를 전함",
+      "source": "신라/KakaoTalk_20261009_131304504_12.jpg",
+      "crop": [
+        0.39,
+        0.78,
+        0.53,
+        0.88
+      ],
+      "image": "photos/three/map-gaya-crown.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "japan-crown",
+      "label": "일본 금동관",
+      "page": "37",
+      "concept": "일본에 문화를 전함",
+      "source": "신라/KakaoTalk_20261009_131304504_12.jpg",
+      "crop": [
+        0.56,
+        0.77,
+        0.71,
+        0.89
+      ],
+      "image": "photos/three/map-japan-crown.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "sogdian",
+      "label": "발해 성터에서 발견된 소그드 은화",
+      "page": "38",
+      "concept": "발해의 교류와 해동성국",
+      "source": "신라/KakaoTalk_20261009_131304504_11.jpg",
+      "crop": [
+        0.09,
+        0.25,
+        0.31,
+        0.4
+      ],
+      "image": "photos/three/map-sogdian.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "warrior",
+      "label": "경주 원성왕릉 무인석",
+      "page": "38",
+      "concept": "통일신라의 교류",
+      "source": "신라/KakaoTalk_20261009_131304504_11.jpg",
+      "crop": [
+        0.7,
+        0.335,
+        0.94,
+        0.78
+      ],
+      "image": "photos/three/map-warrior.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "anak",
+      "label": "안악 3호분의 부엌·고기 창고·수레 창고",
+      "page": "41",
+      "concept": "귀족의 생활",
+      "source": "신라/KakaoTalk_20261009_131304504_08.jpg",
+      "crop": [
+        0.06,
+        0.255,
+        0.93,
+        0.48
+      ],
+      "image": "photos/three/map-anak.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "outing",
+      "label": "수산리 고분의 귀족 나들이",
+      "page": "41",
+      "concept": "귀족의 생활",
+      "source": "신라/KakaoTalk_20261009_131304504_08.jpg",
+      "crop": [
+        0.065,
+        0.66,
+        0.94,
+        0.88
+      ],
+      "image": "photos/three/map-outing.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "yeonga-back",
+      "label": "금동 연가 7년명 여래 입상의 뒷면",
+      "page": "44",
+      "concept": "고구려의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_05.jpg",
+      "crop": [
+        0.26,
+        0.53,
+        0.405,
+        0.72
+      ],
+      "image": "photos/three/map-yeonga-back.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "dancing",
+      "label": "무용총에 그려진 춤추는 사람들",
+      "page": "44",
+      "concept": "고구려의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_05.jpg",
+      "crop": [
+        0.46,
+        0.64,
+        0.96,
+        0.85
+      ],
+      "image": "photos/three/map-dancing.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "king-ornament",
+      "label": "무령왕릉에서 나온 왕관 꾸미개",
+      "page": "45",
+      "concept": "백제의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_04.jpg",
+      "crop": [
+        0.5,
+        0.55,
+        0.76,
+        0.72
+      ],
+      "image": "photos/three/map-king-ornament.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "bunhwang",
+      "label": "경주 분황사 모전석탑",
+      "page": "46",
+      "concept": "신라와 가야의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_03.jpg",
+      "crop": [
+        0.52,
+        0.015,
+        0.955,
+        0.24
+      ],
+      "image": "photos/three/map-bunhwang.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "rider-cup",
+      "label": "도기 기마 인물형 뿔잔",
+      "page": "46",
+      "concept": "신라와 가야의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_03.jpg",
+      "crop": [
+        0.52,
+        0.55,
+        0.66,
+        0.72
+      ],
+      "image": "photos/three/map-rider-cup.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "armor",
+      "label": "판갑옷과 투구",
+      "page": "46",
+      "concept": "신라와 가야의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_03.jpg",
+      "crop": [
+        0.7,
+        0.55,
+        0.85,
+        0.72
+      ],
+      "image": "photos/three/map-armor.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "gaya-tombs",
+      "label": "고령 지산동 고분군",
+      "page": "46",
+      "concept": "신라와 가야의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_03.jpg",
+      "crop": [
+        0.07,
+        0.86,
+        0.97,
+        0.94
+      ],
+      "image": "photos/three/map-gaya-tombs.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "bulguksa",
+      "label": "경주 불국사 전경",
+      "page": "47",
+      "concept": "통일신라의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_02.jpg",
+      "crop": [
+        0.025,
+        0.6,
+        0.965,
+        0.9
+      ],
+      "image": "photos/three/map-bulguksa.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "three-story",
+      "label": "경주 불국사 삼층 석탑",
+      "page": "47",
+      "concept": "통일신라의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_02.jpg",
+      "crop": [
+        0.025,
+        0.225,
+        0.31,
+        0.72
+      ],
+      "image": "photos/three/map-three-story.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "dharani",
+      "label": "무구정광대다라니경",
+      "page": "47",
+      "concept": "통일신라의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_02.jpg",
+      "crop": [
+        0.33,
+        0.435,
+        0.75,
+        0.505
+      ],
+      "image": "photos/three/map-dharani.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "balhae-lantern",
+      "label": "발해의 석등",
+      "page": "48",
+      "concept": "발해의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_01.jpg",
+      "crop": [
+        0.105,
+        0.025,
+        0.39,
+        0.52
+      ],
+      "image": "photos/three/map-balhae-lantern.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "goguryeo-tile",
+      "label": "고구려 수막새",
+      "page": "48",
+      "concept": "발해의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_01.jpg",
+      "crop": [
+        0.425,
+        0.305,
+        0.665,
+        0.51
+      ],
+      "image": "photos/three/map-goguryeo-tile.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "balhae-tile",
+      "label": "발해 수막새",
+      "page": "48",
+      "concept": "발해의 문화",
+      "source": "신라/KakaoTalk_20261009_131304504_01.jpg",
+      "crop": [
+        0.69,
+        0.305,
+        0.94,
+        0.51
+      ],
+      "image": "photos/three/map-balhae-tile.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "three",
+      "key": "imsin",
+      "label": "임신서기석",
+      "page": "48",
+      "concept": "불교와 유교",
+      "source": "신라/KakaoTalk_20261009_131304504_01.jpg",
+      "crop": [
+        0.82,
+        0.56,
+        0.95,
+        0.78
+      ],
+      "image": "photos/three/map-imsin.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "goryeo",
+      "key": "wanggeon",
+      "label": "왕건 청동상",
+      "page": "52",
+      "concept": "후삼국과 고려 건국",
+      "source": "고려/KakaoTalk_20261104_222001800_15.jpg",
+      "crop": [
+        0.025,
+        0.66,
+        0.43,
+        0.999
+      ],
+      "image": "photos/goryeo/map-wanggeon.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "goryeo",
+      "key": "mirror",
+      "label": "배가 그려진 고려 시대의 청동 거울",
+      "page": "56",
+      "concept": "다양한 나라와 교류",
+      "source": "고려/KakaoTalk_20261104_222001800_13.jpg",
+      "crop": [
+        0.69,
+        0.5,
+        0.945,
+        0.72
+      ],
+      "image": "photos/goryeo/map-mirror.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "goryeo",
+      "key": "lacquer",
+      "label": "나전 칠기",
+      "page": "56",
+      "concept": "수출품과 수입품",
+      "source": "고려/KakaoTalk_20261104_222001800_13.jpg",
+      "crop": [
+        0.825,
+        0.855,
+        0.955,
+        0.93
+      ],
+      "image": "photos/goryeo/map-lacquer.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "goryeo",
+      "key": "tomb-mural",
+      "label": "밀양 박익 묘 벽화의 인물 모습",
+      "page": "58",
+      "concept": "양인과 천인",
+      "source": "고려/KakaoTalk_20261104_222001800_09.jpg",
+      "crop": [
+        0.1,
+        0.51,
+        0.92,
+        0.87
+      ],
+      "image": "photos/goryeo/map-tomb-mural.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "goryeo",
+      "key": "inheritance",
+      "label": "재산 상속 모습 — 교과서 그림",
+      "page": "59",
+      "concept": "가족 안의 권리와 의무",
+      "source": "고려/KakaoTalk_20261104_222001800_08.jpg",
+      "crop": [
+        0.1,
+        0.26,
+        0.49,
+        0.47
+      ],
+      "image": "photos/goryeo/map-inheritance.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "goryeo",
+      "key": "panjeon",
+      "label": "합천 해인사 장경판전",
+      "page": "62",
+      "concept": "팔만대장경",
+      "source": "고려/KakaoTalk_20261104_222001800_05.jpg",
+      "crop": [
+        0.04,
+        0.53,
+        0.965,
+        0.93
+      ],
+      "image": "photos/goryeo/map-panjeon.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "goryeo",
+      "key": "dolmen",
+      "label": "고인돌 — 이전 시대 복습 자료",
+      "page": "67",
+      "concept": "단원 마무리: 이전 시대의 무덤",
+      "source": "고려/KakaoTalk_20261104_222001800.jpg",
+      "crop": [
+        0.1,
+        0.235,
+        0.355,
+        0.385
+      ],
+      "image": "photos/goryeo/map-dolmen.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "joseon",
+      "key": "samjeondo",
+      "label": "서울 삼전도비",
+      "page": "78",
+      "concept": "병자호란",
+      "source": "조선_읽기/IMG_6760.jpg",
+      "crop": [
+        0.79,
+        0.205,
+        0.965,
+        0.48
+      ],
+      "image": "photos/joseon/map-samjeondo.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "joseon",
+      "key": "hyanggyo",
+      "label": "강릉향교 명륜당",
+      "page": "81",
+      "concept": "교육과 과거 시험",
+      "source": "조선_읽기/IMG_6763.jpg",
+      "crop": [
+        0.55,
+        0.455,
+        0.915,
+        0.605
+      ],
+      "image": "photos/joseon/map-hyanggyo.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "joseon",
+      "key": "sungkyunkwan",
+      "label": "성균관 명륜당",
+      "page": "81",
+      "concept": "교육과 과거 시험",
+      "source": "조선_읽기/IMG_6763.jpg",
+      "crop": [
+        0.17,
+        0.58,
+        0.49,
+        0.755
+      ],
+      "image": "photos/joseon/map-sungkyunkwan.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "joseon",
+      "key": "board",
+      "label": "승경도판",
+      "page": "87",
+      "concept": "양반집 어린이의 승경도놀이",
+      "source": "조선_읽기/IMG_6768.jpg",
+      "crop": [
+        0.5,
+        0.1,
+        0.77,
+        0.305
+      ],
+      "image": "photos/joseon/map-board.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "joseon",
+      "key": "yunmok",
+      "label": "윤목",
+      "page": "87",
+      "concept": "양반집 어린이의 승경도놀이",
+      "source": "조선_읽기/IMG_6768.jpg",
+      "crop": [
+        0.65,
+        0.32,
+        0.75,
+        0.385
+      ],
+      "image": "photos/joseon/map-yunmok.jpg",
+      "previouslyLinked": false
+    },
+    {
+      "chapter": "goryeo",
+      "key": "rite",
+      "label": "제사를 모시는 모습 — 교과서 그림",
+      "page": "59",
+      "concept": "가족 안의 권리와 의무",
+      "source": "고려/KakaoTalk_20261104_222001800_08.jpg",
+      "image": "photos/goryeo/g-rite.jpg",
+      "previouslyLinked": false
+    }
+  ]
+}
