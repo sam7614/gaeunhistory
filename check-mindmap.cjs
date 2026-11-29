@@ -32,6 +32,21 @@ for(const key of study.choices){
  tree.reset();assert.equal(tree.visible().length,1);assert.equal(tree.selected,tree.root.id);
  console.log(`${key}: initial root only, one-level expansion, branch isolation, collapse/reset, progressive reveal, finite layout and ${all.length} textbook nodes passed.`);
 }
-const ancient=new study.Tree('three');assert.deepEqual(ancient.root.children.map(n=>n.label),['고구려','백제','신라·통일신라','가야','발해']);
+const expectedTopics={
+ three:['고대 국가의 발전','주변 나라와의 교류','고대 국가 사람들의 생활','고대 국가의 문화'],
+ goryeo:['고려의 건국과 나라의 발전','고려의 대외 교류','고려 사람들의 생활','생활에 영향을 준 불교','고려의 문화'],
+ joseon:['조선 전기의 건국과 대외 관계','유교가 다스림과 생활에 준 영향','조선 사람들의 신분과 생활','조선 전기의 문화와 과학']
+};
+const expectedRoots={three:'경쟁하고 교류하며 발전한 고대 국가',goryeo:'다양성을 품은 고려',joseon:'유교 문화가 발달한 조선'};
+for(const key of study.choices){
+ const tree=new study.Tree(key),nodes=[...tree.byId.values()];
+ assert.equal(tree.root.label,expectedRoots[key]);
+ assert.deepEqual(tree.root.children.map(n=>n.label),expectedTopics[key]);
+ assert(nodes.filter(n=>!n.children.length).every(n=>n.depth===3&&n.page&&n.label.length<145),'Each explanation has a textbook page and stays concise.');
+ assert(nodes.filter(n=>n.depth===2).every(n=>n.children.length>0),'Every concept explains its meaning.');
+ const text=nodes.map(n=>n.label).join('\n');
+ assert(!/정답|벌칙이 적혀 있어요.*적어요|사진에 나온.*전체 이름을 적어요/.test(text),'Study notes must not contain quiz-answer instructions.');
+ if(key==='joseon')assert(nodes.every(n=>n.page!=='86'));
+}
 assert.throws(()=>new study.Tree('unknown'));
 console.log('All three folder-level study maps passed.');
