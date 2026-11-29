@@ -66,3 +66,24 @@ for(const bank of [core,goryeo])for(const level of [2,3,4])for(const q of [...ba
  assert(!/박물관|소장처|관람료|개관 시간/.test(text),q.id);
 }
 console.log('Three Kingdoms and Goryeo question banks exclude museum-visit and collection-location trivia.');
+// User-approved answers are equivalent in both directions for written responses.
+for(const pair of [['훈민정음','훈민정음 언해본'],['천민','천인']])for(const a of pair){
+ const q={id:'alias-check',type:'short',a};
+ for(const text of pair){
+  assert(core.isCorrect(q,text));
+  assert(core.isCorrect(q,text.replaceAll(' ','')+'입니다.'));
+  assert(core.isCorrect(q,text.split('').join(' ')));
+  assert.equal(core.gradeExam([q],{[q.id]:text}).score,100);
+ }
+ assert(!core.isCorrect(q,pair[0]+'이 아니다'));
+ assert(!core.isCorrect(q,'모르겠어요'));
+}
+assert(core.isCorrect({type:'short',a:'귀족·평민·천민'},'귀족 평민 천인'));
+assert(!core.isCorrect({type:'short',a:'훈민정음 언해본'},'훈민'));
+const joseon=require('./dist/joseon.js');
+for(const level of [2,3,4]){
+ const book=joseon.photoBank(level).find(q=>q.a==='훈민정음 언해본');
+ assert(core.isCorrect(book,'훈민정음'));assert(core.isCorrect(book,'훈민정음언해본'));
+ for(const bank of [goryeo,joseon])for(const q of bank.shortBank(level).filter(q=>q.a==='천인'))assert(core.isCorrect(q,'천민'));
+}
+console.log('Approved equivalent answers: Hunminjeongeum / Eonhaebon and cheonmin / cheonin, both directions, spacing, compound answer and real photo questions passed.');

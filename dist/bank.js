@@ -165,6 +165,8 @@ function makeBank(level){
 }
 function createExam(level,previous=[],rng=Math.random){if(!Number.isInteger(level)||level<1||level>5)throw Error('난이도는 1~5로 선택해 주세요.');let bank=makeBank(level);let result=[];for(let t=0;t<4;t++){let pool=bank.filter(q=>q.topic===t);let fresh=shuffle(pool.filter(q=>!previous.includes(q.id)),rng);let old=shuffle(pool.filter(q=>previous.includes(q.id)),rng);result.push(...[...fresh,...old].slice(0,5));}return shuffle(result,rng).map(q=>({...q,options:shuffle([q.a,...q.wrong],rng)}));}
 const ALIASES={
+ '훈민정음':['훈민정음 언해본'], '훈민정음 언해본':['훈민정음'],
+ '천민':['천인'], '천인':['천민'],
  '광개토 대왕':['광개토왕','광개토태왕'], '혁거세':['박혁거세'],
  '경주 첨성대':['첨성대'], '불국사와 석굴암':['불국사 석굴암','석굴암 불국사'],
  '삼층 석탑과 다보탑':['석가탑 다보탑','삼층석탑 다보탑','다보탑 석가탑'],
@@ -176,7 +178,7 @@ const ALIASES={
  '고구려':['고구려국'], '주령구':['주령구주사위'], '낙동강 하류':['낙동강하류지역'],
  '농사':['농업','농사짓기','농사를 짓는 일'], '비단':['비단옷'], '초가집':['초가'],
  '각저총의 씨름도':['각저총 씨름도','씨름도','각저총 벽화'],
- '귀족·평민·천민':['귀족 평민 천민','귀족 천민 평민','평민 귀족 천민','평민 천민 귀족','천민 귀족 평민','천민 평민 귀족'],
+ '귀족·평민·천민':['귀족 평민 천민','귀족 천민 평민','평민 귀족 천민','평민 천민 귀족','천민 귀족 평민','천민 평민 귀족','귀족 평민 천인','귀족 천인 평민','평민 귀족 천인','평민 천인 귀족','천인 귀족 평민','천인 평민 귀족'],
  '씨름·격구·사냥':['씨름 격구 사냥','씨름 사냥 격구','격구 씨름 사냥','격구 사냥 씨름','사냥 씨름 격구','사냥 격구 씨름']
 };
 function normalizeAnswer(value){return String(value??'').normalize('NFKC').trim().replace(/(입니다|이에요|예요|이다|이요|요)[.!。]?$/,'').replace(/[\s·ㆍ,，.。!！?？:：\-—–()（）]/g,'').toLowerCase();}
