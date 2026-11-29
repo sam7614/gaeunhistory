@@ -2,6 +2,6 @@
   "name": "gaeunhistory",
   "version": "1.0.0",
   "private": true,
-  "scripts": { "test": "node check-mixed.cjs && node check-joseon.cjs && node check-beginner.cjs", "test:ui": "node check-ui.cjs && node check-joseon-ui.cjs" },
+  "scripts": { "test": "node check-mixed.cjs && node check-joseon.cjs && node check-beginner.cjs && node check-speed.cjs", "test:ui": "node check-ui.cjs && node check-joseon-ui.cjs && node check-speed-ui.cjs" },
   "devDependencies": { "playwright": "1.64.1" }
 }
