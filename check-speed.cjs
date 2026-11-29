@@ -45,5 +45,9 @@ for(const value of [4000,16000,5500,null,NaN])assert.throws(()=>new speed.Sessio
 let time=0;const fragmented=new speed.Session(questions.map((q,i)=>i===0?{...q,a:'청자 어룡형 주전자'}:q),{now:()=>time});fragmented.start();
 assert(!fragmented.hear('청 자 어'));time=1000;assert(!fragmented.hear('룡 형'));time=2000;assert(fragmented.hear('주 전 자'));
 assert.equal(fragmented.items.length,1);assert(!fragmented.hear('주전자'));
+const longName='금동 연가 7년명 여래 입상';
+const letters=new speed.Session(questions.map((q,i)=>i===0?{...q,a:longName}:q),{now:()=>time});letters.start();
+const syllables=Array.from(longName.replaceAll(' ',''));
+for(let i=0;i<syllables.length;i++)assert.equal(letters.hear(syllables[i]),i===syllables.length-1);
 assert(speed.checkSpeech({type:'short',a:'천인'},'정 답 은 천 인 입 니 다'));
 console.log('All 11 durations (5–15 seconds), repeated wrong attempts, final-millisecond answers, fragment joining and whitespace-insensitive grading passed.');

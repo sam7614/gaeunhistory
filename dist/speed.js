@@ -45,7 +45,7 @@ const SPEED=(()=>{
   hear(text){
    if(this.phase!=='question')return false;
    const part=String(text??'').trim();if(!part)return false;
-   this.spokenParts.push(part);this.spokenParts=this.spokenParts.slice(-8);
+   this.spokenParts.push(part);this.spokenParts=this.spokenParts.slice(-32);
    // A pause may split one answer into several final speech results. Try recent
    // complete fragments, starting with the newest answer, without resetting time.
    for(let start=this.spokenParts.length-1;start>=0;start--){
