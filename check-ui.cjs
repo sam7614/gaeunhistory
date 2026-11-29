@@ -17,6 +17,7 @@ const server=http.createServer((req,res)=>{let file=path.join(root,decodeURIComp
  for(const key of ['three','goryeo'])for(let level=1;level<=3;level++){
   const selected=await page.evaluate(({key,level})=>{selectedChapter=key;startExam(level);return {level:selectedLevel,ids:exam.map(q=>q.id),count:exam.length};},{key,level});
   assert.equal(selected.level,level);assert.equal(selected.count,30);
+  assert(await page.evaluate(()=>exam.every(q=>Boolean(q.beginner)===(selectedLevel===1))));
   assert(selected.ids.filter(id=>id.includes('photo')).every(id=>id.includes(`photo${level+1}-`)));
  }
  assert(await page.evaluate(()=>{try{startExam(4);return false;}catch{return true;}}));

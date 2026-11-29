@@ -26,6 +26,7 @@ const server=http.createServer((req,res)=>{const url=new URL(req.url,'http://loc
   if(level!==1){await page.getByRole('button',{name:'단원·난이도 다시 고르기',exact:true}).click();await page.locator(`[data-level="${level}"]`).click();}
   await page.getByRole('button',{name:'새 시험 시작하기',exact:true}).click();
   const count=level===1?50:30;
+  assert(await page.evaluate(()=>exam.every(q=>Boolean(q.beginner)===(selectedLevel===1))));
   assert.equal(await page.locator('.number').count(),count);
   assert.equal(await page.locator('[role=progressbar]').getAttribute('aria-valuemax'),String(count));
   assert.equal(await page.locator('#done-text').innerText(),`0 / ${count} 완료`);
