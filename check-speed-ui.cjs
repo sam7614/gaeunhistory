@@ -21,6 +21,7 @@ const server=http.createServer((req,res)=>{let file=path.join(root,decodeURIComp
  await page.goto(process.env.CHECK_URL||'http://127.0.0.1:18767/');
  await page.getByRole('button',{name:'스피드 퀴즈 선택',exact:true}).click();
  assert.equal(await page.getByRole('heading',{name:'스피드 퀴즈',exact:true}).count(),1);
+ assert.deepEqual(await page.locator('#speed-time option').allTextContents(),Array.from({length:11},(_,i)=>`${i+5}초`));
  for(const [key,name] of [['three','삼국시대'],['goryeo','고려'],['joseon','조선']]){
   await page.getByRole('button',{name,exact:true}).click();
   await page.getByRole('button',{name:'마이크 켜고 시작',exact:true}).click();await page.clock.runFor(10);
@@ -65,6 +66,30 @@ const server=http.createServer((req,res)=>{let file=path.join(root,decodeURIComp
   await page.getByRole('button',{name:'다른 시대 선택',exact:true}).click();
  }
  // Permissions are not counted as answering time; denied mic supports a keyboard fallback.
+ // A 15-second question keeps listening after repeated wrong answers, joins
+ // separately finalized speech fragments, and uses the selected time next round.
+ await page.locator('#speed-time').selectOption('15');
+ await page.getByRole('button',{name:'마이크 켜고 시작',exact:true}).click();await page.clock.runFor(10);
+ assert.equal(await page.locator('#speed-seconds').innerText(),'15');
+ assert.equal(await page.evaluate(()=>SpeedUI.session.answerMs),15000);
+ await page.evaluate(()=>{SpeedUI.session.questions[0]={...SpeedUI.session.questions[0],a:'훈민정음 언해본'};});
+ for(let i=0;i<3;i++){await page.evaluate(()=>window.__speech.say('틀린 답'));await page.clock.runFor(1000);assert.equal(await page.locator('#speed-position').innerText(),'1');}
+ await page.evaluate(()=>{const r=[{transcript:'틀린 답'},{transcript:'훈민정음 언해본'}];r.isFinal=true;window.__speech.onresult({resultIndex:0,results:[r]});});
+ assert.equal(await page.evaluate(()=>SpeedUI.session.items.length),0,'A lower-ranked recognition alternative must not override the words shown.');
+ await page.evaluate(()=>window.__speech.say('훈 민'));await page.clock.runFor(1000);
+ assert.equal(await page.locator('#speed-position').innerText(),'1');
+ await page.evaluate(()=>window.__speech.say('정 음'));await page.clock.runFor(700);
+ assert.equal(await page.locator('#speed-position').innerText(),'2');
+ assert.equal(await page.locator('#speed-seconds').innerText(),'15');
+ await page.setViewportSize({width:390,height:844});
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await page.screenshot({path:path.join(__dirname,'../speed-time-mobile.png'),fullPage:true});
+ await page.getByRole('button',{name:'그만하기',exact:true}).click();await page.locator('#speed-finish').click();
+ await page.getByRole('button',{name:'새 스피드 퀴즈',exact:true}).click();assert.equal(await page.locator('#speed-time').inputValue(),'15');
+ await page.getByRole('button',{name:'고려',exact:true}).click();assert.equal(await page.locator('#speed-time').inputValue(),'15');
+ await page.screenshot({path:path.join(__dirname,'../speed-time-setup-mobile.png'),fullPage:true});
+ await page.setViewportSize({width:1280,height:1000});
+ await page.locator('#speed-time').selectOption('5');
  await page.evaluate(()=>{window.__speechMode='deny';});
  await page.getByRole('button',{name:'마이크 켜고 시작',exact:true}).click();await page.clock.runFor(10);
  await page.clock.runFor(6000);assert.equal(await page.evaluate(()=>SpeedUI.session.items.length),0);

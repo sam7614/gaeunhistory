@@ -60,7 +60,7 @@ const server=http.createServer((req,res)=>{let file=path.join(root,decodeURIComp
  assert.equal(await page.locator('.score>strong').innerText(),'0');
  await page.getByRole('button',{name:'단원·난이도 다시 고르기',exact:true}).click();
  // A photo must require its full artifact name, even at the highest retained stage.
- await page.evaluate(()=>{selectedChapter='goryeo';startExam(3);exam[0]={...GORYEO.photoBank(4).find(q=>q.id.endsWith('g-teapot')),options:[]};position=0;renderExam();});
+ await page.evaluate(()=>{selectedChapter='goryeo';startExam(3);exam[0]={...GORYEO.photoBank(4).find(q=>q.id.endsWith('g-teapot')),id:'g-ui-exact-teapot',options:[]};position=0;renderExam();});
  await page.getByRole('textbox',{name:'답을 직접 써 보세요.',exact:true}).fill('청자어룡형주전자');
  assert.equal(await page.getByRole('radio').count(),0);
  await page.getByRole('button',{name:'답안 제출하기',exact:true}).click();

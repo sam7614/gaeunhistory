@@ -22,15 +22,16 @@ const SPEED=(()=>{
  }
  function checkSpeech(q,text){
   // 정답을 포함했다는 이유만으로 긴 문장이나 부정문을 맞혔다고 하지 않습니다.
-  const clean=String(text??'').trim().replace(/^(?:제\s*답은|정답은|답은)\s*/, '');
+  const clean=String(text??'').normalize('NFKC').replace(/\s+/g,'').replace(/^(?:제답은|정답은|답은)/, '');
   const spokenNumbers={'팔만대장경':['8만 대장경'],'4군 6진':['사군 육진','4군 육진','사군 6진'],'28자':['스물여덟 글자','이십팔 자']};
   return core.isCorrect({...q,accepted:[...(q.accepted??[]),...(spokenNumbers[q.a]??[])]},clean);
  }
  class Session{
   constructor(questions,{answerMs=5000,feedbackMs=2000,correctMs=650,now=()=>performance.now()}={}){
    if(questions.length!==25||questions.some(q=>q.type!=='short'))throw Error('단답형 25문제가 필요해요.');
+   if(!Number.isInteger(answerMs)||answerMs<5000||answerMs>15000||answerMs%1000!==0)throw Error('답변 시간은 5초부터 15초까지 선택해 주세요.');
    this.questions=questions;this.answerMs=answerMs;this.feedbackMs=feedbackMs;this.correctMs=correctMs;this.now=now;
-   this.index=0;this.phase='ready';this.items=[];this.deadline=null;this.remaining=null;this.lastHeard='';
+   this.index=0;this.phase='ready';this.items=[];this.deadline=null;this.remaining=null;this.lastHeard='';this.spokenParts=[];
   }
   get question(){return this.questions[this.index];}
   start(){if(this.phase!=='ready')return false;this.phase='question';this.deadline=this.answerMs==null?null:this.now()+this.answerMs;return true;}
@@ -41,6 +42,18 @@ const SPEED=(()=>{
    if(!checkSpeech(this.question,text))return false;
    this.finish('correct',text);return true;
   }
+  hear(text){
+   if(this.phase!=='question')return false;
+   const part=String(text??'').trim();if(!part)return false;
+   this.spokenParts.push(part);this.spokenParts=this.spokenParts.slice(-8);
+   // A pause may split one answer into several final speech results. Try recent
+   // complete fragments, starting with the newest answer, without resetting time.
+   for(let start=this.spokenParts.length-1;start>=0;start--){
+    if(this.answer(this.spokenParts.slice(start).join(' ')))return true;
+    if(this.phase!=='question')return false;
+   }
+   return false;
+  }
   finish(reason,chosen=null){
    if(this.phase!=='question')return false;
    this.items.push({...this.question,chosen,correct:reason==='correct',reason});
@@ -49,7 +62,7 @@ const SPEED=(()=>{
   advance(){
    if(this.phase!=='feedback')return false;
    if(this.index===this.questions.length-1){this.phase='done';this.deadline=null;return true;}
-   this.index++;this.phase='question';this.lastHeard='';this.deadline=this.answerMs==null?null:this.now()+this.answerMs;return true;
+   this.index++;this.phase='question';this.lastHeard='';this.spokenParts=[];this.deadline=this.now()+this.answerMs;return true;
   }
   tick(){if(this.deadline===null||this.now()<this.deadline)return false;return this.phase==='question'?this.finish('timeout'):this.phase==='feedback'?this.advance():false;}
   pause(){if(!['question','feedback'].includes(this.phase))return false;this.resumePhase=this.phase;this.remaining=this.deadline===null?null:Math.max(0,this.deadline-this.now());this.phase='paused';this.deadline=null;return true;}
