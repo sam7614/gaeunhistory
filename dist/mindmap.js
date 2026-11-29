@@ -101,6 +101,29 @@ const STUDY_MAP=(()=>{
    ])
   ])}
  };
+ // Use the same textbook crops as the quiz, with explicit concept matching.
+ // Only the picture, its name and page are shared; quiz prompts stay out of study notes.
+ const photoSources=typeof module!=='undefined'
+  ?{three:require('./bank.js').photoBank(2),goryeo:require('./goryeo.js').photoBank(2),joseon:require('./joseon.js').photoBank(2)}
+  :{three:photoBank(2),goryeo:GORYEO.photoBank(2),joseon:JOSEON.photoBank(2)};
+ const photoLinks={
+  three:{'고대 국가의 놀이':['dice','wrestling','hunting'],'고구려의 문화':['yeonga'],'백제의 문화':['mireuk','incense','tomb'],'신라와 가야의 문화':['cheomseongdae','crown'],'통일신라의 문화':['buddha','dabotap']},
+  goryeo:{'원과 주고받은 문화':['g-jokduri'],'연등회와 팔관회':['g-festival'],'팔만대장경':['g-blocks'],'목판 인쇄와 금속 활자':['g-jikji','g-type'],'교과서에 나온 고려청자':['g-pillow','g-stool','g-vase','g-incense','g-teapot']},
+  joseon:{'유교 정신이 반영된 한양':['j-gyeongbok','j-jongmyo','j-sajik','j-sungnye'],'기본 법전 경국대전':['j-gyeongguk'],'교육과 과거 시험':['j-seodang'],'삼강행실도':['j-samgang'],'훈민정음 창제':['j-hunmin'],'다양한 책의 편찬':['j-nongsa','j-medical'],'양반 중심의 문화와 도자기':['j-buncheong','j-white'],'농사에 도움을 준 과학':['j-honcheon'],'시각과 비의 양을 잰 기구':['j-sundial','j-rain']}
+ };
+ const photoNames={wrestling:'각저총의 씨름도',hunting:'무용총의 수렵도','g-incense':'청자 투각 칠보무늬 뚜껑 향로','g-festival':'연등회 모습','j-seodang':'김홍도의 「서당」'};
+ for(const [chapter,links] of Object.entries(photoLinks)){
+  const concepts=maps[chapter].root.children.flatMap(topic=>topic.children);
+  for(const [label,keys] of Object.entries(links)){
+   const node=concepts.find(n=>n.label===label);if(!node)throw Error(`사진을 연결할 개념이 없어요: ${label}`);
+   for(const key of keys){
+    const image=`photos/${chapter==='three'?'':chapter+'/'}${key}.jpg`;
+    const source=photoSources[chapter].find(p=>p.image===image);if(!source)throw Error(`교과서 사진이 없어요: ${image}`);
+    const name=photoNames[key]??source.a;
+    node.children.push({label:name,page:source.page,image,alt:`교과서 사진: ${name}`,chapter});
+   }
+  }
+ }
  const choices=['three','goryeo','joseon'];
  const nodeWidth=depth=>depth===0?220:depth===1?220:depth===2?240:310;
  const nodeX=depth=>{let x=32;for(let i=0;i<depth;i++)x+=nodeWidth(i)+50;return x;};
