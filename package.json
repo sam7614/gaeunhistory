@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "test": "node check-mixed.cjs && node check-joseon.cjs && node check-beginner.cjs && node check-speed.cjs && node check-mindmap.cjs",
-    "test:ui": "node check-ui.cjs && node check-joseon-ui.cjs && node check-speed-ui.cjs && node check-mindmap-ui.cjs"
+    "test": "node check-mixed.cjs && node check-joseon.cjs && node check-beginner.cjs && node check-speed.cjs && node check-mindmap.cjs && node check-occupation.cjs",
+    "test:ui": "node check-ui.cjs && node check-joseon-ui.cjs && node check-speed-ui.cjs && node check-mindmap-ui.cjs && node check-occupation-ui.cjs"
   },
   "devDependencies": {
     "playwright": "1.64.1"

@@ -102,6 +102,7 @@ const STUDY_MAP=(()=>{
    ])
   ])}
  };
+ maps.occupation=typeof module!=='undefined'?require('./occupation-mindmap.js'):OCCUPATION_STUDY_MAP;
  // Use the same textbook crops as the quiz, with explicit concept matching.
  // Only the picture, its name and page are shared; quiz prompts stay out of study notes.
  const photoSources=typeof module!=='undefined'
@@ -131,7 +132,7 @@ const STUDY_MAP=(()=>{
   if(!node)throw Error(`교과서 사진의 학습 가지를 찾을 수 없어요: ${photo.concept}`);
   node.children.push({...photo,alt:`교과서 사진: ${photo.label}`});
  }
- const choices=['three','goryeo','joseon'];
+ const choices=['three','goryeo','joseon','occupation'];
  const nodeWidth=depth=>depth===0?220:depth===1?220:depth===2?240:310;
  const nodeX=depth=>{let x=32;for(let i=0;i<depth;i++)x+=nodeWidth(i)+50;return x;};
  // Stable IDs and inherited chapter/color avoid mixing sources or branches.

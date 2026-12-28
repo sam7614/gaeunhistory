@@ -8,7 +8,7 @@ assert.equal(audit.photos.length,81);
 assert.deepEqual(audit.counts,{three:43,goryeo:18,joseon:20});
 assert.deepEqual(audit.missingSourcePages.joseon,[86]);
 assert.equal(audit.photos.filter(p=>!p.previouslyLinked).length,45);
-assert.deepEqual(study.choices,['three','goryeo','joseon']);
+assert.deepEqual(study.choices,['three','goryeo','joseon','occupation']);
 for(const key of study.choices){
  const tree=new study.Tree(key),all=[...tree.byId.values()];
  assert.deepEqual(tree.visible().map(n=>n.id),[tree.root.id]);
@@ -43,9 +43,10 @@ for(const key of study.choices){
 const expectedTopics={
  three:['고대 국가의 발전','주변 나라와의 교류','고대 국가 사람들의 생활','고대 국가의 문화'],
  goryeo:['고려의 건국과 나라의 발전','고려의 대외 교류','고려 사람들의 생활','생활에 영향을 준 불교','고려의 문화'],
- joseon:['조선 전기의 건국과 대외 관계','유교가 다스림과 생활에 준 영향','조선 사람들의 신분과 생활','조선 전기의 문화와 과학']
+ joseon:['조선 전기의 건국과 대외 관계','유교가 다스림과 생활에 준 영향','조선 사람들의 신분과 생활','조선 전기의 문화와 과학'],
+ occupation:['일제의 침략에 대한 저항','일제의 통치와 사람들의 고통','나라를 되찾으려는 노력','도시와 일상생활의 변화','더 나은 세상을 만들려는 노력']
 };
-const expectedRoots={three:'경쟁하고 교류하며 발전한 고대 국가',goryeo:'다양성을 품은 고려',joseon:'유교 문화가 발달한 조선'};
+const expectedRoots={three:'경쟁하고 교류하며 발전한 고대 국가',goryeo:'다양성을 품은 고려',joseon:'유교 문화가 발달한 조선',occupation:'일제의 침략과 광복을 위한 노력'};
 for(const key of study.choices){
  const tree=new study.Tree(key),nodes=[...tree.byId.values()];
  assert.equal(tree.root.label,expectedRoots[key]);
@@ -53,20 +54,19 @@ for(const key of study.choices){
  assert(nodes.filter(n=>!n.children.length).every(n=>n.depth===3&&n.page&&n.label.length<145),'Each explanation has a textbook page and stays concise.');
  assert(nodes.filter(n=>n.depth===2).every(n=>n.children.length>0),'Every concept explains its meaning.');
  const pictures=nodes.filter(n=>n.image);
- assert.equal(pictures.length,{three:43,goryeo:18,joseon:20}[key]);
+ assert.equal(pictures.length,{three:43,goryeo:18,joseon:20,occupation:32}[key]);
  assert.equal(new Set(pictures.map(n=>n.image)).size,pictures.length);
  for(const picture of pictures){
   assert(picture.alt.includes(picture.label)&&picture.page);
   assert(picture.image.startsWith(key==='three'?'photos/':`photos/${key}/`));
   if(key==='three')assert(!/photos\/(goryeo|joseon)\//.test(picture.image));
   assert(fs.existsSync(path.join(__dirname,'dist',picture.image)));
-  const entry=audit.photos.find(p=>p.image===picture.image&&p.chapter===key);
+  const entry=(key==='occupation'?require('./dist/occupation-photos'):audit.photos).find(p=>p.image===picture.image&&(key==='occupation'||p.chapter===key));
   assert(entry,`Missing textbook audit record: ${picture.image}`);
   assert.equal(picture.label,entry.label);
   assert.equal(picture.page,entry.page);
   assert.equal(tree.byId.get(tree.parents.get(picture.id)).label,entry.concept);
-  const reviewed=audit.reviewedPages.find(p=>p.source===entry.source);
-  assert(reviewed&&reviewed.chapter===key&&reviewed.linkedImages.includes(picture.image));
+  if(key!=='occupation'){const reviewed=audit.reviewedPages.find(p=>p.source===entry.source);assert(reviewed&&reviewed.chapter===key&&reviewed.linkedImages.includes(picture.image));}
  }
  if(key==='goryeo'){
   const teapot=pictures.find(n=>n.image.endsWith('/g-teapot.jpg'));
@@ -80,4 +80,4 @@ for(const key of study.choices){
 for(const photo of audit.photos)assert([...new study.Tree(photo.chapter).byId.values()].some(n=>n.image===photo.image),'Every catalogued photo is reachable from a study branch.');
 assert([...new study.Tree('goryeo').byId.values()].some(n=>n.label.includes('고인돌')&&n.label.includes('이전 시대')),'The prehistoric review photo must not be presented as a Goryeo artifact.');
 assert.throws(()=>new study.Tree('unknown'));
-console.log('All three folder-level study maps passed.');
+console.log('All four folder-level study maps passed.');

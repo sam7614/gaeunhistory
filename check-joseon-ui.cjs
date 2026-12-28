@@ -8,10 +8,10 @@ const server=http.createServer((req,res)=>{const url=new URL(req.url,'http://loc
  const page=await browser.newPage({viewport:{width:1280,height:1000}}),errors=[];
  page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.status()>=400)errors.push(`${r.status()} ${r.url()}`);});
  await page.goto(process.env.CHECK_URL||'http://127.0.0.1:18766/');
- assert.equal(await page.getByRole('tab').count(),3);
+ assert.equal(await page.getByRole('tab').count(),4);
  await page.getByRole('tab',{name:/고려/}).click();await page.keyboard.press('ArrowRight');
  assert.equal(await page.getByRole('tab',{name:/조선/}).getAttribute('aria-selected'),'true');
- await page.keyboard.press('End');assert.equal(await page.getByRole('tab',{name:/조선/}).getAttribute('aria-selected'),'true');
+ await page.keyboard.press('End');assert.equal(await page.getByRole('tab',{name:/일제강점기/}).getAttribute('aria-selected'),'true');
  await page.keyboard.press('ArrowRight');assert.equal(await page.getByRole('tab',{name:/삼국시대/}).getAttribute('aria-selected'),'true');
  await page.getByRole('tab',{name:/조선/}).click();
  assert((await page.locator('.scope').innerText()).includes('72~85, 87~91'));
@@ -78,5 +78,5 @@ const server=http.createServer((req,res)=>{const url=new URL(req.url,'http://loc
  assert.equal(await page.locator('.number').count(),30);assert.equal(await page.locator('#done-text').innerText(),'0 / 30 완료');
  assert(await page.evaluate(()=>exam.every(q=>q.chapter==='goryeo')));
  assert.deepEqual(errors,[]);
- console.log('Joseon UI passed: three tabs, keyboard navigation, counts 50/30/30, full answer flow, all 15 images, grading, explanations, empty submission, retries, mobile and chapter isolation.');
+ console.log('Joseon UI passed: four tabs, keyboard navigation, counts 50/30/30, full answer flow, all 15 images, grading, explanations, empty submission, retries, mobile and chapter isolation.');
  }finally{await browser?.close();server.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

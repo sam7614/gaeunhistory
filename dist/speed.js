@@ -3,7 +3,7 @@ const SPEED=(()=>{
  const core=typeof module!=='undefined'?require('./bank.js'):{shuffle,freshPick,isCorrect,normalizeAnswer};
  const beginner=typeof module!=='undefined'?require('./beginner.js'):BEGINNER;
  function createQuiz(key,bank,previous=[],rng=Math.random){
-  if(!['three','goryeo','joseon'].includes(key))throw Error('공부할 시대를 선택해 주세요.');
+  if(!['three','goryeo','joseon','occupation'].includes(key))throw Error('공부할 시대를 선택해 주세요.');
   const records=bank.records??bank.FACTS;
   const shorts=bank.shortBank(2);
   const pool=bank.makeBank(2).map(q=>{

@@ -183,7 +183,7 @@ const ALIASES={
 };
 function normalizeAnswer(value){return String(value??'').normalize('NFKC').trim().replace(/(입니다|이에요|예요|이다|이요|요)[.!。]?$/,'').replace(/[\s·ㆍ,，.。!！?？:：\-—–()（）]/g,'').toLowerCase();}
 function isAnswered(q,answers){return answers[q.id]!==undefined&&String(answers[q.id]).trim()!=='';}
-function isCorrect(q,value){if(value==null)return false;if(q.type!=='short')return value===q.a;const accepted=[q.a,...(q.accepted??[]),...(ALIASES[q.a]??[])];return accepted.some(a=>normalizeAnswer(a)===normalizeAnswer(value));}
+function isCorrect(q,value){if(value==null)return false;if(q.type!=='short')return value===q.a;const accepted=[q.a,...(q.accepted??[]),...(ALIASES[q.a]??[])];const literal=v=>String(v??'').normalize('NFKC').trim().replace(/[\s·ㆍ,，.。!！?？:：\-—–()（）]/g,'').toLowerCase();const answer=literal(value);return accepted.some(a=>['','입니다','이에요','예요','이다','이요','요'].some(ending=>answer===literal(a)+ending));}
 const PHOTO_RECORDS=[
  ['cheomseongdae',3,'경주 첨성대','46','돌을 쌓은 하늘 관측 시설의 사진','별·해·달의 움직임을 관측하던 시설로 알려져 있어요.','옛사람들이 하늘의 움직임을 관측했어요.'],
  ['crown',3,'금관총 금관','46','금빛 장신구를 찍은 사진','금판을 오리고 붙여 만들었으며 옥 장식도 있어요.','신라의 금속 공예 기술이 뛰어났어요.'],

@@ -22,7 +22,7 @@ const server=http.createServer((req,res)=>{let file=path.join(root,decodeURIComp
  await page.getByRole('button',{name:'스피드 퀴즈 선택',exact:true}).click();
  assert.equal(await page.getByRole('heading',{name:'스피드 퀴즈',exact:true}).count(),1);
  assert.deepEqual(await page.locator('#speed-time option').allTextContents(),Array.from({length:11},(_,i)=>`${i+5}초`));
- for(const [key,name] of [['three','삼국시대'],['goryeo','고려'],['joseon','조선']]){
+ for(const [key,name] of [['three','삼국시대'],['goryeo','고려'],['joseon','조선'],['occupation','일제강점기']]){
   await page.getByRole('button',{name,exact:true}).click();
   await page.getByRole('button',{name:'마이크 켜고 시작',exact:true}).click();await page.clock.runFor(10);
   assert(await page.evaluate(k=>SpeedUI.session.questions.every(q=>q.chapter===k&&q.type==='short'&&q.beginner),key));
@@ -135,5 +135,5 @@ const server=http.createServer((req,res)=>{let file=path.join(root,decodeURIComp
  await page.evaluate(()=>{window.__hidden=true;document.dispatchEvent(new Event('visibilitychange'));});
  assert.equal(await page.evaluate(()=>phase),'exam');
  assert.deepEqual(errors,[]);
- console.log('Speed UI passed: all 3 eras, 25 speech answers each, 5-second clock, wrong/interim/late events, pause, permission denial, timeouts, keyboard, network error, hidden tab, mobile, results and regular-exam isolation. Speech API was mocked; physical microphone recognition needs user testing.');
+ console.log('Speed UI passed: all 4 eras, 25 speech answers each, 5-second clock, wrong/interim/late events, pause, permission denial, timeouts, keyboard, network error, hidden tab, mobile, results and regular-exam isolation. Speech API was mocked; physical microphone recognition needs user testing.');
  }finally{await browser?.close();server.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

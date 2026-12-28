@@ -4,7 +4,7 @@ const SpeedUI=(()=>{
  let answerSeconds=5;
  const previousByChapter={};
  const Recognition=()=>window.SpeechRecognition??window.webkitSpeechRecognition;
- const bank=()=>key==='three'?{FACTS,makeBank,shortBank}:key==='goryeo'?GORYEO:JOSEON;
+ const bank=()=>key==='three'?{FACTS,makeBank,shortBank}:key==='goryeo'?GORYEO:key==='joseon'?JOSEON:OCCUPATION;
  const escape=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  function entry(){return `<section class="panel speed-entry" aria-label="스피드 퀴즈"><div><span class="eyebrow">새로운 도전 · 1단계</span><h2>말로 푸는 스피드 퀴즈</h2><p>선택한 시대의 단답형 25문제! 문제마다 5~15초 중 시간을 골라 정답을 말해 보세요.</p></div><button class="primary" id="speed-entry">스피드 퀴즈 선택</button></section>`;}
  function cleanupRecognition(){

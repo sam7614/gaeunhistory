@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict');
 const core=require('./dist/bank.js'),goryeo=require('./dist/goryeo.js'),joseon=require('./dist/joseon.js'),beginner=require('./dist/beginner.js');
-for(const [key,b] of [['three',core],['goryeo',goryeo],['joseon',joseon]]){
+for(const [key,b] of [['three',core],['goryeo',goryeo],['joseon',joseon],['occupation',require('./dist/occupation')]]){
  const sources=b.FACTS??b.records;
  // Check the full first-stage pool, not just one random exam.
  for(const raw of [...b.makeBank(2).map(q=>({...q,type:'choice',cloze:undefined,options:[q.a,...q.wrong]})),...b.shortBank(2),...b.photoBank(2)]){
@@ -15,7 +15,7 @@ for(const [key,b] of [['three',core],['goryeo',goryeo],['joseon',joseon]]){
  }
  for(let round=0;round<10;round++){
   const raw=b.createMixedExam(2),exam=raw.map(q=>beginner.adapt(q,key,sources));
-  assert.equal(exam.length,key==='joseon'?50:30);assert(exam.every(q=>q.chapter===key));
+  assert.equal(exam.length,['joseon','occupation'].includes(key)?50:30);assert(exam.every(q=>q.chapter===key));
   const answers=Object.fromEntries(exam.map(q=>[q.id,q.type==='short'?q.a.replaceAll(' ','')+'입니다.':q.a]));
   assert.equal(core.gradeExam(exam,answers,b.topics??b.TOPICS).score,100);
  }

@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict');
 const speed=require('./dist/speed.js'),core=require('./dist/bank.js');
-const banks={three:core,goryeo:require('./dist/goryeo.js'),joseon:require('./dist/joseon.js')};
+const banks={three:core,goryeo:require('./dist/goryeo.js'),joseon:require('./dist/joseon.js'),occupation:require('./dist/occupation.js')};
 for(const [key,bank] of Object.entries(banks)){
  let previous=[];
  for(let i=0;i<25;i++){

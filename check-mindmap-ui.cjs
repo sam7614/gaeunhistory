@@ -9,8 +9,8 @@ const server=http.createServer((req,res)=>{let file=path.join(root,decodeURIComp
  page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.status()>=400)errors.push(`${r.status()} ${r.url()}`);});
  await page.goto(process.env.CHECK_URL||'http://127.0.0.1:18768/');
  await page.getByRole('button',{name:'마인드맵으로 공부하기',exact:true}).click();
- assert.equal(await page.locator('[data-map-country]').count(),3);
- for(const [key,name] of [['three','삼국시대'],['goryeo','고려'],['joseon','조선']]){
+ assert.equal(await page.locator('[data-map-country]').count(),4);
+ for(const [key,name] of [['three','삼국시대'],['goryeo','고려'],['joseon','조선'],['occupation','일제강점기']]){
   await page.getByRole('button',{name:`${name} 마인드맵`,exact:true}).click();
   assert.equal(await page.locator('[data-map-node]').count(),1);
   assert.equal(await page.locator('#map-stage img').count(),0,'Pictures stay hidden with their branches.');
@@ -42,13 +42,13 @@ const server=http.createServer((req,res)=>{let file=path.join(root,decodeURIComp
   }
   assert.equal(await page.locator('[data-map-node]').count(),await page.evaluate(()=>MindmapUI.tree.byId.size));
   const pictures=page.locator('.map-photo-thumb');
-  assert.equal(await pictures.count(),{three:43,goryeo:18,joseon:20}[key]);
+  assert.equal(await pictures.count(),{three:43,goryeo:18,joseon:20,occupation:32}[key]);
   for(let i=0;i<await pictures.count();i++){
    const picture=pictures.nth(i);await picture.scrollIntoViewIfNeeded();
    await picture.evaluate(img=>img.decode());
    assert(await picture.evaluate(img=>img.complete&&img.naturalWidth>0));
   }
-  const addedKey={three:'map-balhae-lantern',goryeo:'map-panjeon',joseon:'map-samjeondo'}[key];
+  const addedKey={three:'map-balhae-lantern',goryeo:'map-panjeon',joseon:'map-samjeondo',occupation:'celadon'}[key];
   await page.locator(`.map-photo-thumb[src$="/${addedKey}.jpg"]`).click();
   assert((await page.locator('#map-photo-full').getAttribute('src')).endsWith(`/${addedKey}.jpg`));
   await page.locator('#map-photo-full').evaluate(img=>img.decode());
@@ -110,5 +110,5 @@ const server=http.createServer((req,res)=>{let file=path.join(root,decodeURIComp
  await page.getByRole('button',{name:'스피드 퀴즈 선택',exact:true}).click();
  assert.equal(await page.getByRole('heading',{name:'스피드 퀴즈',exact:true}).count(),1);
  assert.deepEqual(errors,[]);
- console.log('Mindmap UI passed: all eras, progressive expansion, 81 textbook photos loaded, matched enlarged images, keyboard/Escape/focus restore, mobile viewer, layout and quiz isolation.');
+ console.log('Mindmap UI passed: all eras, progressive expansion, 113 textbook photos loaded, matched enlarged images, keyboard/Escape/focus restore, mobile viewer, layout and quiz isolation.');
  }finally{await browser?.close();server.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

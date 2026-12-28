@@ -158,6 +158,7 @@ const BEGINNER=(()=>{
   const next={...q,a,accepted:[...(q.accepted??[]),...(a!==q.a?[q.a]:[])],q:q.type==='short'&&q.cloze?'문장의 빈칸에 알맞은 말을 쓰세요.':rewrite(patch.q??(q.type==='choice'&&source?source.q:q.q),protect),why:rewrite(patch.why??q.why,protect),options,wrong,beginner:true};
   if(q.type==='short'&&q.cloze)next.cloze=rewrite(patch.cloze??q.cloze,protect);
   if(q.photo)next.q=q.q.includes('놀이')?'사진 속 놀이의 이름을 쓰세요.':q.q.includes('그림의 제목')?'그림의 제목을 쓰세요.':q.exactName?'사진을 보고 교과서에 나온 이름을 쓰세요.\n도자기는 이름을 줄이지 말고 모두 적어 주세요.':'사진 속 유물이나 유적의 이름을 쓰세요.';
+  if(q.photo&&q.chapter==='occupation')next.q=q.q;
   return next;
  }
  return {adapt};
